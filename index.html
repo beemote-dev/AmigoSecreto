@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Use o código de cinco letras para descobrir quem você tirou no Amigo Chocolate.">
+  <title>Amigo Chocolate</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <div class="illustration" aria-hidden="true">
+      <span class="spark spark-top">✦</span>
+      <span class="spark spark-left">✦</span>
+      <span class="spark spark-right">✧</span>
+      <div class="chocolate">
+        <span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+        <div class="wrapper"></div>
+      </div>
+    </div>
+    <h1>Amigo Chocolate</h1>
+    <p class="intro">Digite seu código para descobrir quem você tirou.</p>
+
+    <form id="reveal-form" novalidate>
+      <label for="code">Seu código de 5 letras</label>
+      <input id="code" name="code" type="text" placeholder="ABCDE" required
+        pattern="[A-Za-z]{5}" autocomplete="off" autocapitalize="characters"
+        spellcheck="false" aria-describedby="code-error">
+      <p class="error" id="code-error" aria-live="polite"></p>
+      <button type="submit">Descobrir quem eu tirei</button>
+    </form>
+
+    <section id="result" class="result" aria-labelledby="result-title" hidden>
+      <p>Você tirou</p>
+      <h2 id="result-title" tabindex="-1"></h2>
+      <button id="reset" class="reset" type="button">Ocultar e usar outro código</button>
+    </section>
+
+    <noscript><p>Ative o JavaScript para consultar seu código.</p></noscript>
+  </main>
+</body>
+</html>

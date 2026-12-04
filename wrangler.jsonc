@@ -1,0 +1,16 @@
+{
+  "name": "amigo-chocolate",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-12-04",
+  "workers_dev": true,
+  "preview_urls": false,
+  "build": {
+    "command": "node server/build.mjs"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+/dist/
+/.sorteio.local.json
+/.wrangler/
+/.dev.vars*
+/.env*
